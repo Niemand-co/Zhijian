@@ -1,0 +1,20 @@
+{
+  "name": "zhijian-local",
+  "interface": {
+    "displayName": "纸间 · 本地插件"
+  },
+  "plugins": [
+    {
+      "name": "zhijian-ipad",
+      "source": {
+        "source": "local",
+        "path": "./plugins/zhijian-ipad"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

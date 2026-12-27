@@ -1,0 +1,7 @@
+# Keep launcher line endings in source archives as well as Windows checkouts.
+*.cmd -text whitespace=cr-at-eol
+*.command text eol=lf
+*.sh text eol=lf
+# Generated from dependency notices with their original line endings.
+iPadCanvas/BoardWeb/Notices.txt -text
+iPadCanvas/BoardWeb/tldraw-LICENSE.txt -text

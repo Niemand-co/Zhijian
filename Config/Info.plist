@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+<key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+<key>CFBundleDisplayName</key><string>纸间</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+<key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+<key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+<key>LSRequiresIPhoneOS</key><true/>
+<key>ZhijianPairingService</key><string>$(ZHIJIAN_BUNDLE_PREFIX).pairing</string>
+<key>ChatGPTClientID</key><string>$(ZHIJIAN_CHATGPT_CLIENT_ID)</string>
+<key>ChatGPTRedirectURL</key><string>$(ZHIJIAN_CHATGPT_REDIRECT_URL)</string>
+<key>UILaunchScreen</key><dict/>
+<key>NSCameraUsageDescription</key><string>扫描你电脑上显示的配对二维码，连接自己的工作站。</string>
+<key>NSMicrophoneUsageDescription</key><string>当你开始听写或语音对话时，使用麦克风将你说的话转成文字。</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>将听写和语音对话转成文字。优先在 iPad 上识别，设备或语言不支持时，音频可能发送至 Apple 进行识别。</string>
+<key>NSPhotoLibraryAddUsageDescription</key><string>将你选择导出的画布图片保存到照片图库。</string>
+<key>NSLocalNetworkUsageDescription</key><string>连接你选择的 Codex 工作站，收发消息、白板选区和工程图片。</string>
+<key>NSAppTransportSecurity</key><dict><key>NSAllowsLocalNetworking</key><true/></dict>
+<key>UIApplicationSceneManifest</key><dict><key>UIApplicationSupportsMultipleScenes</key><false/></dict>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationPortraitUpsideDown</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
+</dict></plist>

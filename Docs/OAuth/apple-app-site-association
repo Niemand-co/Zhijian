@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["APP_ID_PREFIX.org.example.Zhijian.iPad"],
+        "components": [
+          { "/": "/oauth/callback" }
+        ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": ["APP_ID_PREFIX.org.example.Zhijian.iPad"]
+  }
+}

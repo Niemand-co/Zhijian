@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "zhijian-ipad",
+  "version": "0.2.0",
+  "description": "管理 Windows 桌面版 Codex 与纸间 iPad 的连接。通过本机面板选择网络、确认开启、显示配对码和停止共享。",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/ipad-connection/SKILL.md",
+      "interface": {
+        "displayName": "纸间 · 连接 iPad",
+        "shortDescription": "在本机开启或停止 iPad 连接",
+        "longDescription": "使用桌面应用内置的 Codex App Server。默认关闭。局域网模式在私网监听，公网试用需另行同意且逐台核对设备。配对码只在电脑面板显示。",
+        "developerName": "纸间",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "打开纸间的 iPad 连接面板",
+          "查看纸间 iPad 连接状态",
+          "停止纸间 iPad 连接"
+        ],
+        "brandColor": "#176659"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+html, body, #app { position: fixed; inset: 0; margin: 0; overflow: hidden; overscroll-behavior: none; }
+body { -webkit-text-size-adjust: 100%; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; }
+#app { touch-action: none; }
+#app .tlui-menu-zone, #app .tlui-style-panel { -webkit-touch-callout: none; }
+.quick-palette { position: fixed; margin: 0; z-index: 1000000; padding: 6px; border-radius: 22px; border: 1px solid light-dark(#ddd,#414141); background: light-dark(white, #222); color: light-dark(#212121,#eee); box-shadow: 0 4px 24px #0002; }
+.quick-palette::backdrop { background-color: transparent; }
+.quick-palette section { display: flex; justify-content: space-evenly; }
+.quick-palette button { width: 44px; height: 44px; background: transparent; border-radius: 15px; border: none; display: grid; place-items: center; font: 15px -apple-system, sans-serif; color: inherit; }
+.quick-palette button:active, .quick-palette button[aria-pressed=true] { background:light-dark(#e7f1ff,#18334f); color:light-dark(#0656bd,#81bcff) }
+.quick-palette span { width:20px; height:20px; display:block; border-radius:50% }
+.ask-region { position: fixed; z-index: 500; width: 112px; height: 44px; padding: 0; border: none; border-radius: 22px; background: #1260ca; box-shadow: 0 3px 14px #0002; font: 600 15px -apple-system,sans-serif; color: white; }
+.ask-region:active { background:#0a4da7; }

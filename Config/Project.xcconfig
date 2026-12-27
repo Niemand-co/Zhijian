@@ -1,0 +1,3 @@
+// Override the signing team and bundle prefix in an untracked Local.xcconfig.
+ZHIJIAN_BUNDLE_PREFIX = org.example.Zhijian
+#include? "Local.xcconfig"

@@ -1,0 +1,5 @@
+github.com/coder/websocket v1.8.17
+https://github.com/coder/websocket/tree/a3ffca62f6219180c2a75ec8dd1dd2b051df3d05
+
+Unmodified Go sources and native assembly needed for macOS and Windows,
+including internal/bpool, internal/errd and internal/util. See LICENSE.txt.
